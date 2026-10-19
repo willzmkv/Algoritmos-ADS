@@ -519,3 +519,11 @@ int main()
     } while (opcao_menu != 0);
     return 0;
 }
+
+//Wíllian, teu programa implementa as operações principais e está dividido em funções. A prevenção de matrículas repetidas, a pesquisa e a listagem de aprovados estão bem encaminhadas. O ponto extra também respeita o limite das notas e atualiza a média.
+
+//Na opção de ponto extra, você solicita um valor para cada nota. A operação solicitada foi considerada como um mesmo acréscimo aplicado às três notas, então essa leitura precisa acontecer uma única vez. Revise também as mensagens de aprovação: uma impressão usa média maior que 7, outra usa maior ou igual a 7, e ambas precisam considerar a situação matriculada para manter a regra consistente.
+
+//Na leitura da situação, utilize uma variável inteira, valide a opção e depois converta para o enum. A função de maior média precisa retornar -1 quando não houver elementos válidos. Também faltam verificar falhas nas leituras numéricas, rejeitar anos inválidos e registrar os testes finais.
+
+//Você já tem um sistema funcional. Reutilizar imprimirAluno na listagem ajudará a eliminar repetições e evitar diferenças entre as apresentações.

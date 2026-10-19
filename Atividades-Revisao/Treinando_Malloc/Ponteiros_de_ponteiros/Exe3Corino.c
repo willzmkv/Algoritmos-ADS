@@ -1,25 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-// int main () {
-//     int quantidade = 0;
-//     float *notas = (float*)malloc(quantidade*(sizeof(float)));
-//     if (notas == NULL) {
-//         printf("ERRO AO ALOCAR MEMÓRIA\n");
-//         return 1;
-//     }
-//
-
-//     lerNotas(notas);
-//     calcularMedia(notas, media);
-//     printf("A média das notas é de %.2f.\n", *media);
-//     free(notas);
-//     free(media);
-
-//     return 0;
-
-// }
-
 void iniciarNotas(float **p, int quantidade)
 {
     *p = (float *)malloc(quantidade * (sizeof(float)));
